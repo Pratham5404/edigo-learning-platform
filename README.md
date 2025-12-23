@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Edigo - AI Powered Learning Platform
 
-## Getting Started
+Edigo is a unified intelligent learning platform that connects teachers and students in one space. It addresses the fragmented learning experience by integrating content, assessments, and AI-driven support into a single ecosystem.
 
-First, run the development server:
+## 🚀 Key Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+* [cite_start]**Unified Smart Classroom:** Integrates learning management, assessments, and resources[cite: 15].
+* **Real-Time Interaction:** Live chat and doubt solving powered by **Socket.IO** and custom Node.js server.
+* [cite_start]**AI Content Generation:** Teachers can auto-generate course materials, lesson plans, and quizzes using AI[cite: 16].
+* [cite_start]**Personalized Learning:** Students receive AI-curated summaries, flashcards, and tailored practice sets[cite: 17].
+* [cite_start]**AI Doubt Assistant:** Context-aware doubt resolution using LLMs[cite: 18].
+* [cite_start]**Analytics Dashboard:** Tracks student performance and identifies weak areas[cite: 10].
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* [cite_start]**Frontend:** Next.js, Tailwind CSS[cite: 68].
+* [cite_start]**Backend:** Custom Node.js Server, Socket.IO[cite: 69].
+* [cite_start]**Authentication:** Clerk[cite: 68].
+* [cite_start]**Database:** PostgreSQL with Drizzle ORM & Supabase[cite: 70].
+* [cite_start]**AI Engine:** Groq SDK for LLM processing[cite: 69].
+* [cite_start]**Integrations:** YouTube API for transcript extraction[cite: 75].
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Installation & Setup
 
-## Learn More
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/YOUR_USERNAME/edigo.git](https://github.com/YOUR_USERNAME/edigo.git)
+    cd edigo
+    ```
 
-To learn more about Next.js, take a look at the following resources:
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3.  **Environment Setup:**
+    Create a `.env` file in the root directory and add your keys (Clerk, Supabase, Groq, etc.).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4.  **Run the Development Server:**
+    Since this uses a custom server for Socket.IO:
+    ```bash
+    npm run dev
+    ```
+    *Note: Ensure your package.json scripts point to `node server.js` for production start.*
